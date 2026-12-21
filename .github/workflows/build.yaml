@@ -7,15 +7,20 @@ on:
       - master
 
 jobs:
-  build:
-    runs-on: ubuntu-22.04
+  deploy:
+    runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
+      - name: Git checkout
+        uses: actions/checkout@v2
         with:
-          hugo-version: "0.147.3"
+          submodules: true 
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v2
+        with:
+          hugo-version: '0.79.1'
           extended: true
+
       - name: Build
         run: hugo --minify
 

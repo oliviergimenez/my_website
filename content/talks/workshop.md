@@ -1,6 +1,6 @@
 +++
 
-date = "2025-12-23T00:00:00"
+date = "2026-12-21T00:00:00"
 draft = false
 
 title = "Workshops"
@@ -11,6 +11,8 @@ widget = "custom"
 weight = 8
 
 +++
+
+Nov-Dec, 2026. Bayesian statistics with R for Master and PhD students. Slides and videos [here](https://oliviergimenez.github.io/bayesian-stats-with-R/).
 
 Nov-Dec, 2025. Bayesian statistics with R for Master and PhD students. Slides and videos [here](https://oliviergimenez.github.io/bayesian-stats-with-R/).
 

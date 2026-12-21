@@ -1,6 +1,6 @@
 +++
 
-date = "2025-12-23T00:00:00"
+date = "2026-12-21T00:00:00"
 draft = false
 
 title = "Former lab members"
@@ -20,36 +20,45 @@ A list of my former Master students is available [here](/MasterStudents.pdf).
 
 <br>
 
+![](/img/simon.jpeg)
+**[Simon Lacombe](https://www.researchgate.net/profile/Simon-Lacombe-3)** (PhD 2023-2026) studied the drivers of European otter recolonization in France using non-invasive sampling and statistical ecology. He was co-supervised by [Sébastien Devillard](https://lbbe.univ-lyon1.fr/fr/annuaires-des-membres/devillard-sebastien). Simon is now a post-doc at CEFE. 
+
+<hr> 
+
+<img src="/img/cassie.jpg" width="150"> **[Cassie Speakman](https://cassiespeakman.github.io/)** (post-doc 2024-2026) works on the population consequences of human disturbance on small carnivores. This is joint work with Sandrine Ruette from [French Office of Biodiversity](https://ofb.gouv.fr/). Cassie is now a post-doc at RMIT university in Melbourne, Australia. 
+
+<hr> 
+
 ![](/img/maelis.jpeg)
-**Maëlis Kervellec** (PhD 2021-2024) developed statistical models for the analysis of camera trap data with applications in large carnivores population ecology. This was joint work with colleagues from the [French Office of Biodiversity](https://ofb.gouv.fr/). Maëlis was co-supervised by Cyril Milleret. 
+**Maëlis Kervellec** (PhD 2021-2024) developed statistical models for the analysis of camera trap data with applications in large carnivores population ecology. This was joint work with colleagues from the [French Office of Biodiversity](https://ofb.gouv.fr/). Maëlis was co-supervised by Cyril Milleret. She is now a post-doc at Cornell, USA.
 
 <hr>
 
 ![](/img/oksana.png)
-**[Oksana Grente](https://www.researchgate.net/profile/Oksana-Grente)** (PhD 2018-2021, post-doc 2023-2025) worked at evaluating the impact of lethal control on the French wolf population, with a special interest in social structure and livestock depredation. This was joint work with Sarah Bauduin, Christophe Duchamp and Nolwenn Hoguet-Drouet from [French Office of Biodiversity](https://ofb.gouv.fr/).
+**[Oksana Grente](https://www.researchgate.net/profile/Oksana-Grente)** (PhD 2018-2021, post-doc 2023-2025) worked at evaluating the impact of lethal control on the French wolf population, with a special interest in social structure and livestock depredation. This was joint work with Sarah Bauduin, Christophe Duchamp and Nolwenn Hoguet-Drouet from [French Office of Biodiversity](https://ofb.gouv.fr/). Oksana is now a post-doc at UMR BIOSP in Avignon, France. 
 
 <hr>
 
-<img src="/img/adelaide.jpeg" width="150"> **Célian Monchy** (PhD 2022-2025) worked on the propagation of uncertainties related to the automatic processing of sensor data in different models in ecology. Célian was co-supervised by [Marie-Pierre Etienne](https://marieetienne.github.io/).
+<img src="/img/adelaide.jpeg" width="150"> **Célian Monchy** (PhD 2022-2025) worked on the propagation of uncertainties related to the automatic processing of sensor data in different models in ecology. Célian was co-supervised by [Marie-Pierre Etienne](https://marieetienne.github.io/). Célian is now a post-doc at UMR MARBEC in Montpellier, France. 
 
 <hr>
 
-<img src="/img/lea.jpg" width="130"> **Léa Pautrel** (PhD 2022-2025) investigated the use of deep learning coupled with continuous-time models to exploit sensor data, in particular cam traps. She was co-supervised by [Marie-Pierre Etienne](https://marieetienne.github.io/) and Sylvain Moulherat from [TerrOïko](https://www.terroiko.fr/fr).
+<img src="/img/lea.jpg" width="130"> **Léa Pautrel** (PhD 2022-2025) investigated the use of deep learning coupled with continuous-time models to exploit sensor data, in particular cam traps. She was co-supervised by [Marie-Pierre Etienne](https://marieetienne.github.io/) and Sylvain Moulherat from [TerrOïko](https://www.terroiko.fr/fr). Léa is now a post-doc at UMR CEFE in Montpellier, France. 
 
 <hr> 
 
 ![](/img/javi.png)
-**Javi Fernández-López** (post-doc 2022-2023) is interested in conservation biology and phylogeography. He is modelling the distribution of mammals in Europe by integrating various sources of data. Check out his website <https://allthiswasfield.blogspot.com>.
+**Javi Fernández-López** (post-doc 2022-2023) is interested in conservation biology and phylogeography. He is modelling the distribution of mammals in Europe by integrating various sources of data. Check out his website <https://allthiswasfield.blogspot.com>. Javi is now Profesor ayudante at Universidad Complutense de Madrid, Spain. 
 
 <hr> 
 
 ![](/img/monia.jpg)
-**Mónia Nakamura Mercier Real** (PhD 2019-2024) is investigating the impacts of anthropogenic factors on large carnivores persistence in human-dominated landscapes. She used wolf in Spain and Portugal as a model species to address how different humanization levels can influence habitat selection and land use, and ultimately affect its demography, status and viability. The thesis was co-supervised with [José Vicente López-Bao](https://scholar.google.es/citations?user=mWcf6MsAAAAJ&hl=es) and [Pedro Monterroso](https://scholar.google.com/citations?user=2ulB-8QAAAAJ&hl=en).
+**Mónia Nakamura Mercier Real** (PhD 2019-2024) is investigating the impacts of anthropogenic factors on large carnivores persistence in human-dominated landscapes. She used wolf in Spain and Portugal as a model species to address how different humanization levels can influence habitat selection and land use, and ultimately affect its demography, status and viability. The thesis was co-supervised with [José Vicente López-Bao](https://scholar.google.es/citations?user=mWcf6MsAAAAJ&hl=es) and [Pedro Monterroso](https://scholar.google.com/citations?user=2ulB-8QAAAAJ&hl=en). She is now a post-doc at CIBIO in Porto, Portugal. 
 
 <hr>
 
 ![](/img/bea.jpg)
-**Béatrice Chataigner** (EPHE diploma 2020-2022) is working on locally-based monitoring programs in Kenya. Her research project aimed at exploring the performances of current ecological monitoring program of Kenyan conservanciesin addressing their needs in terms of adaptive management at local level as well as ecosystem level. Béatrice works for IUCN in the [Program on African Protected Areas and Conservation](https://papaco.org/). Her work was jointly supervised by [Nicholas Pilfold](https://institute.sandiegozoo.org/staff/nicholas-pilfold-phd) and [Aurélien Besnard](https://www.cefe.cnrs.fr/fr/actus/44-french/recherche/bc/bev/291-aurelien-besnard).
+**Béatrice Chataigner** (EPHE diploma 2020-2022) is working on locally-based monitoring programs in Kenya. Her research project aimed at exploring the performances of current ecological monitoring program of Kenyan conservanciesin addressing their needs in terms of adaptive management at local level as well as ecosystem level. Béatrice works for IUCN in the [Program on African Protected Areas and Conservation](https://papaco.org/). Her work was jointly supervised by [Nicholas Pilfold](https://institute.sandiegozoo.org/staff/nicholas-pilfold-phd) and [Aurélien Besnard](https://www.cefe.cnrs.fr/fr/actus/44-french/recherche/bc/bev/291-aurelien-besnard). She is now doing a PhD with Julie Louvrier at UMR ASTRE in Montpellier, France. 
 
 <hr> 
 
@@ -57,16 +66,16 @@ A list of my former Master students is available [here](/MasterStudents.pdf).
 
 <hr> 
 
-![](/img/matt.jpg) **Matthew Silk** (post-doc 2022-2023) is a behavioural and disease ecologist researching the links between population dynamics and social structure by developing new social network and demographic models. Matt was a MCSA research fellow. He is now a research fellow in Edinburgh. 
+![](/img/matt.jpg) **Matthew Silk** (post-doc 2022-2023) is a behavioural and disease ecologist researching the links between population dynamics and social structure by developing new social network and demographic models. Matt was a MCSA research fellow. He is now a research fellow in Edinburgh, Scotland. 
 
 <hr> 
 
-<img src="/img/louis.jpg" width="150"> **Louis Barbu** (intern 2022) was a second year student of [BTSA GPN](https://www.onisep.fr/Ressources/Univers-Formation/Formations/Post-bac/btsa-gestion-et-protection-de-la-nature). Louis conducted a study on the functionality of ecological corridors through the European otter in the Hérault department.
+<img src="/img/louis.jpg" width="150"> **Louis Barbu** (intern 2022) was a second year student of [BTSA GPN](https://www.onisep.fr/Ressources/Univers-Formation/Formations/Post-bac/btsa-gestion-et-protection-de-la-nature). Louis conducted a study on the functionality of ecological corridors through the European otter in the Hérault department. He is now a research technician at INRAE in Castanet-Tolosan, France.
 
 <hr> 
 
 ![](/img/juju2.png)
-**Julie Louvrier** (post-doc 2022) is an ecologist with strong quantitative skills. She worked on the interactions between large carnivores using occupancy models.
+**Julie Louvrier** (post-doc 2022) is an ecologist with strong quantitative skills. She worked on the interactions between large carnivores using occupancy models. She is now an INRAE researcher at UMR ASTRE in Montpellier, France. 
 
 <hr> 
 
@@ -76,7 +85,7 @@ A list of my former Master students is available [here](/MasterStudents.pdf).
 <hr> 
 
 ![](/img/alix.jpg)
-**Alix Cosquer** (post-doc 2019-2022) is an environmental psychologist. She studied how to favor connections between nature and children using educative marine areas, and worked on children's relationships with nature in schools.
+**Alix Cosquer** (post-doc 2019-2022) is an environmental psychologist. She studied how to favor connections between nature and children using educative marine areas, and worked on children's relationships with nature in schools. She is now a post-doc at UMR CEFE in Montpellier, France. 
 
 <hr> 
 
@@ -87,7 +96,7 @@ A list of my former Master students is available [here](/MasterStudents.pdf).
 <hr> 
 
 ![](/img/valentin.png)
-**Valentin Lauret** (PhD 2018-2021) developed integrated models for monitoring of bottlenose dolphins in the network of marine protected areas in the French Mediterranean Sea. This was joint work with Hélène Labach from the [MIRACETI](https://www.facebook.com/miraceticetaces/) NGO. Valentin is now a post-doc with Aurélien Besnard.
+**Valentin Lauret** (PhD 2018-2021) developed integrated models for monitoring of bottlenose dolphins in the network of marine protected areas in the French Mediterranean Sea. This was joint work with Hélène Labach from the [MIRACETI](https://www.facebook.com/miraceticetaces/) NGO. Valentin is now a CNRS researcher at UMR CEFE in Montpellier, France.
 
 <hr>
 
@@ -101,7 +110,7 @@ A list of my former Master students is available [here](/MasterStudents.pdf).
 for studying hybridization in the wild. As case studies, she considered dolphins in the Gulf of Corinth in Greece (with Giovanni Bearzi and Silvia Bonizzoni from [Dolphin Biology and 
 Conservation](http://www.dolphinbiology.org/)) and wolves in Italy (with [Paolo 
 Ciucci](https://www.researchgate.net/profile/Paolo_Ciucci) from University of Rome - 
-La Sapienza). Nina is now a post-doc with Paolo Ciucci working on estimating population abundance of brown bears.
+La Sapienza). Nina is now a post-doc at La Sapienza university in Rome, Italy.
 
 <br>
 
@@ -136,7 +145,7 @@ understand coexistence patterns and build trans-boundary management tools for co
 between large carnivores and human activities in Europe. This was joint work with [John 
 Linnell](https://nina.academia.edu/JohnLinnell) from NINA (Norway) and 
 [Luigi Boitani](http://bbcd.bio.uniroma1.it/bbcd/en/users/boitani-luigi) from 
-University of Rome - La Sapienza. Vincenzo is now a post-doc with ISPRA back in Italy working on the African swine fever epidemics in wild boar. 
+University of Rome - La Sapienza. Vincenzo is now a permanent researcher with ISPRA back in Italy working on the African swine fever epidemics in wild boar. 
 
 <br>
 
@@ -146,7 +155,7 @@ University of Rome - La Sapienza. Vincenzo is now a post-doc with ISPRA back in 
 **Julie Louvrier** (PhD 2015-2018) evaluated and developed occupancy models for assessing the 
 distribution of large carnivores (wolf, lynx) in Europe. This was joint work with 
 Christophe Duchamp, Nolwenn Hoguet-Drouet and Eric Marboutin from [ONCFS](http://www.oncfs.gouv.fr/).
-Julie is now a post-doc at the [Leibniz Institute for Zoo and Wildlife Research](http://www.leibniz-izw.de/en/joulie-louvrier-en.html).
+Julie is now an INRAE researcher at UMR ASTRE in Montpellier, France.
 
 <br>
 
@@ -245,7 +254,7 @@ Eric Baubet). She did a post-doc in Norway. Marlène is now a [permanent researc
 ![](/img/lucile-marescot.jpg)
 **Lucile Marescot** (PhD 2010-2012, post-doc 2017-2019) analyzed the 
 recolonization of wolves in France (joint work with Eric Marboutin and Guillaume Chapron). She did a post-doc in the US and another post-doc in Germany. Then she developed multi-species occupancy models for large mammals. This was a collaboration with Christophe Duchamp and Nolwenn Hoguet-Drouet from [ONCFS](http://www.oncfs.gouv.fr/) (France) and Arnaud Lyet from
-[WWF-US](https://www.worldwildlife.org/pages/arnaud-lyet-ph-d). After working as a freelance [data scientist in conservation biology](https://lucilemarescot.wordpress.com/a-propos/), Lucile got a permanent position as a [researcher at CIRAD](https://www6.montpellier.inrae.fr/cbgp).
+[WWF-US](https://www.worldwildlife.org/pages/arnaud-lyet-ph-d). After working as a freelance [data scientist in conservation biology](https://lucilemarescot.wordpress.com/a-propos/), Lucile got a permanent position as a [researcher at CIRAD](https://www6.montpellier.inrae.fr/cbgp) at UMR CBGP in Montpellier, France.
  
 <br>
 
@@ -254,7 +263,7 @@ recolonization of wolves in France (joint work with Eric Marboutin and Guillaume
 ![](/img/cubaynes_s.jpg)
 **Sarah Cubaynes** (PhD 2009-2011, post-doc 2017) developed capture-recapture 
 mixed models (joint work with Christian Lavergne). After a post-doc both in the UK at Oxford and in the US working in the Yellowstone, she did another post-doc with us. Sarah is now 
-[assistant professor](https://www.ephe.fr/annuaire/sarah-cubaynes).
+[assistant professor](https://www.ephe.fr/annuaire/sarah-cubaynes) at UMR CEFE in Montpellier, France.
  
 <br>
 

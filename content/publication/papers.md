@@ -1,6 +1,6 @@
 +++
 
-date = "2025-12-23T00:00:00" 
+date = "2026-12-21T00:00:00"
 draft = false
 
 title = "Papers" 
@@ -17,17 +17,47 @@ weight = 7
 
 **Preprints**
 
-1.  Milleret C., C. Duchamp, S. Bauduin, C. Kaerle, A. Pirog, G. Queney, O. Gimenez (2025). [Estimating wolf population size in France using non-invasive genetic sampling and spatial capture recapture models](http://arxiv.org/abs/2508.12434) arXiv preprint.
+1. Gimenez O., A. G. Keller, L. Marescot, C. Boettiger, C. Speakman (2026). [Using stochastic dynamic programming for making decisions about invasive species](https://www.biorxiv.org/content/10.64898/2026.09.05.749566v1). bioRxiv preprint
 
-2.  Desprez M., V. Miele, O. Gimenez (2023). [Nine tips for ecologists using machine learning](https://arxiv.org/abs/2305.10472) arXiv preprint.
+2. Mottier C., I. Lang, J. Nicolas, O. Gimenez (2026). [Using Temporal Replication and Partial Pooling to Improve Practical Identifiability in Presence-Only Poisson Point Process Models](https://arxiv.org/abs/2610.29365). arXiv preprint
 
-3.  Louvrier J., M. Fidino, J.V. Stuardo, O. Gimenez (2024). [How reliably can species co-occurrence be inferred from occupancy models?](https://www.biorxiv.org/content/10.1101/2024.10.29.620848v1.abstract).
+3. Ballester C., S. Lacombe, S. Devillard, L. D'Hollande, Y. Raulet, V. Sablain, G. Didier, R. Mathevet, C. Miaud, C. Oyon, S. Richarte, S. Rouvière, A. Valentini, N. Vazzoler-Antoine, O. Gimenez (2026). [Environmental DNA enables rapid detection of invasive coypu and complements camera trapping](https://www.biorxiv.org/content/10.64898/2026.09.11.749317v1.abstract). bioRxiv preprint
+
+4. Lacombe, S., S. Devillard, C. Kauffmann, O. Gimenez (2026). [A process-based dynamic occupancy model to study range dynamics under non-equilibrium conditions](https://arxiv.org/abs/2605.04807) arXiv preprint
+
+5.  Desprez M., V. Miele, O. Gimenez (2023). [Nine tips for ecologists using machine learning](https://arxiv.org/abs/2305.10472) arXiv preprint.
+
+6.  Louvrier J., M. Fidino, J.V. Stuardo, O. Gimenez (2024). [How reliably can species co-occurrence be inferred from occupancy models?](https://www.biorxiv.org/content/10.1101/2024.10.29.620848v1.abstract). bioRxiv preprint
 
 ------------------------------------------------------------------------
 
 **Published**
 
+1. Gimenez, O., A. Keller, C. Milleret (2026). [Bayesian decision theory for wildlife management under uncertainty: From inference to action.](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1002/2688-8319.70366) *Ecological Solutions and Evidence* 7: e70366. 
+
+1. Kervellec, M., O. Gimenez, A. Sanz-Pérez, W. Zhang, R. Sollmann, R. Bischof, P. Dupont, P. de Valpine, D. Turek, C. Vanpé, P.-Y. Quenette, J. Sentilles, V. Sazatornil, S. Palazón, I. A. Jordana, R. Jato, M. M. Elósegui Irurtia, J. Solà de la Torre, C. Milleret (2026). [A Non-Euclidean Movement Model to Quantify Landscape Connectivity with Open Spatial Capture–Recapture Models](/pubs/KervellecMilleret2026.pdf) *Ecology* 107: e70480.
+
+1. Maurer, G., O. Gimenez, B. Mulot, N. Lescureux (2027). [How Changes in Elephant-Handling Practices Shape Human Perceptions of Their Wild Conspecifics](https://link.springer.com/article/10.1007/s10745-026-00798-8) *Human Ecology* 55: 39.
+
+1. Gimenez, O., C. Mottier, C. Giacomel, J. Blanchet, S. Perret, A. Lucas, C. de Franceschi, N. Vazzoler, M. Lecouturier, R. Duda, K. Berthier, T. Le Brun, N. Lescureux, F. Rosell, C. A. Robstad, E. Artige, S. Piry, M. Cianchetti-Benedetti, N. Charbonnel (2026). [A glue-on GPS tagging protocol for coypu (Myocastor coypus): insights from a pilot study](/pubs/glueonGPScoypu2026.pdf) *European Journal of Wildlife Research* 72: 155.
+
+1. Gimenez, O., S. Ranc, Y. Raulet, C. Delaire, V. Sablain, A. Dubost, B. Franc, P. Dias, A. Cosquer (2026). [Médiation scientifique autour de la préservation des zones humides : le bassin versant du Lez (Montpellier, France) et la loutre d’Europe (Lutra lutra) comme cas d’étude](https://revue-set.fr/article/view/9749) *Sciences, Eaux et Territoires* 50 (9749): 1-7.
+
+1. Lacombe, S., S. Devillard, L. D'Hollande, Y. Raulet, V. Sablain, L. Barbu, G. Didier, R. Mathevet, C. Miaud, C. Oyon, E. le Pommelet, S. Richarte, S. Rouvière, A. Valentini, N. Vazzoler-Antoine, O. Gimenez (2026). [Comparative efficiency of eDNA, camera traps and scat surveys to detect a semi-aquatic mammal across multiple catchments](/pubs/lacombe2026ancons.pdf) *Animal Conservation* 29: 594-605.
+
+1. Carpentier, C.A.E., M. Heurich, O. Devineau, O. Gimenez, J. D. C. Linnell (2026). [Adaptive harvesting of two trophic levels stabilises predator–prey dynamics. Simulations with Eurasian lynx and European roe deer](https://nsojournals.onlinelibrary.wiley.com/doi/full/10.1002/wlb3.01628) *Wildlife Biology* e01628.
+
+1. Cosquer, A., O. Gimenez, V. de Saint Vaulry, C. Francesiaz (2026). [Evaluating Education for Biodiversity: A Scoping Review of Practices and Frameworks](https://osf.io/preprints/socarxiv/kpa7f_v1) *Biological Conservation* 320: 111899.
+
+1.  Le Coeur C., J. Perret, A. Besnard, S. Cubaynes, C. Monchy, M. Naciri, M. Nakamura, O. Gimenez (2026). [Contribution and applications of demographic concepts to conservation](/pubs/lecoeuretal2026.pdf) *Biological Conservation* 316: 111776.
+
+1.  Milleret C., C. Duchamp, S. Bauduin, C. Kaerle, A. Pirog, G. Queney, O. Gimenez (2026). [Estimating wolf population size in France using non-invasive genetic sampling and spatial capture recapture models](/pubs/milleretetal2026.pdf) *Biological Conservation* 317: 111772. 
+
+1.  Nakamura M., P. Monterroso, H. Rio-Maior, R. Godinho, F. Álvares, J. V. López-Bao, O. Gimenez (2026). [Assessing key demographic parameters and viability of a wolf population in a highly human-dominated landscape](/pubs/nakamuraetal2026.pdf) *Biological Conservation* 316: 111784. 
+
 1.  Bauduin, S., Gimenez, O., Drouet-Hoguet, N., Louvrier, J., & Duchamp, C. (2025). [Calibrating an occupancy metric to monitor elusive territorial species at large scale: Application to the grey wolf population in France](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1002/2688-8319.70165) *Ecological Solutions and Evidence* 6: e70165.
+
+1.  Speakman C., O. Gimenez, N. H. Schumaker, S. M. Watkins, J.-M. Vandel, M. Mathevet, S. Ruette & S. Devillard (2025). [Accounting for spatial heterogeneity in trapping pressure and its impact on population dynamics of sympatric pine and stone martens](https://link.springer.com/article/10.1007/s10980-025-02282-y) *Landscape Ecology* 41: 22. 
 
 1.  Grente O., T. Opitz, C. Duchamp, N. Drouet-Hoguet, S. Chamaillé-Jammes, O. Gimenez (2025). [Spatio-temporal dynamics of attacks around deaths of wolves: A statistical assessment of lethal control efficiency in France](https://peercommunityjournal.org/articles/10.24072/pcjournal.652/) *Peer Community Journal* 5: e128.
 
@@ -40,7 +70,7 @@ Delaire C., Duval L., Lescureux N., Mathevet R., Tronel T., Juillet N., Furnari 
 Dubost A., Franc B., Le Pommelet E., D’hollande L., Rouvière S., Oyon C., Cosquer A., Kervellec M., Dias P.,
 Grosset S., Michaux J., Beaumariage A., André A. & Devillard S. 2025.[Étude du retour de la Loutre d'Europe Lutra lutra (Linnaeus, 1758) sur le fleuve Lez (fleuve côtier, Hérault, France) grâce aux méthodes non-invasives de suivi des populations et une collaboration étroite entre structures académiques et territoriales](https://hal.science/hal-04725018/). *Naturae*  12: 33-52.
 
-3.  Gimenez O. (2025). [Estimating invasive rodent abundance using removal data and hierarchical models](/pubs/Gimenez2025NeoBiotaproofs.pdf) *NeoBiota* in press. [Preprint](https://arxiv.org/abs/2501.01809).
+3.  Gimenez O. (2025). [Estimating invasive rodent abundance using removal data and hierarchical models](https://doi.org/10.3897/neobiota.103.145876) *NeoBiota* 103: 249-265.
 
 4.  Altwegg R., Salau S., Abadi F., Cervantes F., Clark A.E., Distiller G., Gimenez O., Henry D.A.W., Johnston A., Joo R., Karenyi N., Kuiper T., Marques T.A., Ngwenya M., Oosthuizen W.C., Photopoulou T., Slingsby J., Sutherland C., V. Visser (2025). [Emerging Topics and New Directions in Statistical Ecology](https://link.springer.com/article/10.1007/s42519-025-00460-4) *Journal of Statistical Theory and Practice* 19: 44.
 
@@ -70,7 +100,7 @@ Grosset S., Michaux J., Beaumariage A., André A. & Devillard S. 2025.[Étude d
 
 17. Grente O., S. Bauduin, N. L. Santostasi, S. Chamaillé-Jammes, C. Duchamp, N. Drouet-Hoguet, O. Gimenez (2024). [Evaluating the effects of wolf culling on livestock predation when considering wolf population dynamics in an individual-based model](https://nsojournals.onlinelibrary.wiley.com/doi/10.1002/wlb3.01227) *Wildlife Biology* e01227.
 
-18. Morin A., O. Gimenez, L. L. Sousa, J. Seymour-Smith, H. O'Donnell, M.-L. Delignette-Muller, D. Madhlamoto, A. J. Loveridge, M. Valeix (2024). [Response of a carnivore community to water management in a semi-arid savanna](https://www.sciencedirect.com/science/article/pii/S0006320724003392). *Biological Conservation* 299.
+18. Morin A., O. Gimenez, L. L. Sousa, J. Seymour-Smith, H. O'Donnell, M.-L. Delignette-Muller, D. Madhlamoto, A. J. Loveridge, M. Valeix (2024). [Response of a carnivore community to water management in a semi-arid savanna](https://www.sciencedirect.com/science/article/pii/S0006320724003392). *Biological Conservation* 299: 110777.
 
 19. Lauret V., O. Gimenez, H. Labach, N. Lescureux (2024). [Smokescreen or groundwork? The paradox of ecological monitoring in the management of Marine Protected Areas](https://doi.org/10.1016/j.marpol.2024.106383) *Marine Policy* 170:106383.
 

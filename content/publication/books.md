@@ -1,6 +1,6 @@
 +++
 
-date = "2025-12-23T00:00:00"
+date = "2026-12-21T00:00:00"
 draft = false
 
 title = "Books and book chapters"
@@ -11,6 +11,12 @@ widget = "custom"
 weight = 8
 
 +++
+
+{{< figure src="/img/cover-crc-bayesbook.png" width="60%" title="Gimenez O. (2027). [Introduction to Bayesian statistics with R using Nimble and brms.](https://www.taylorfrancis.com/books/mono/10.1201/9781042064908/introduction-bayesian-statistics-using-nimble-brms-olivier-gimenez)">}}
+
+{{< figure src="/img/cover-quae-book.png" width="60%" title="Gimenez O. (2026). [Introduction à la statistique bayésienne avec le logiciel R.](https://oliviergimenez.github.io/statistique-bayes-quae/)">}}
+
+{{< figure src="/img/cover-banana-book.png" width="60%" title="Gimenez O. (2026). [Bayesian analysis of capture-recapture data with hidden Markov models: Theory and case studies in R and NIMBLE.](https://oliviergimenez.github.io/banana-book/)">}}
 
 {{< figure src="/img/anaylsedonneeecologie_siteBiotopeEd.png" title="Barnagaud J.-Y. and Gimenez O. (2025). [Analyse de données en écologie - Introduction aux outils statistiques avec R.](https://www.biotope-editions.fr/produit/analyse-de-donnees-en-ecologie/)" >}}
 

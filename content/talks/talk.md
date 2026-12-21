@@ -1,6 +1,6 @@
 +++
 
-date = "2025-12-23T00:00:00"
+date = "2026-12-21T00:00:00"
 draft = false
 
 title = "Talks"
@@ -12,9 +12,17 @@ weight = 7
 
 +++
 
-* Présentation du projet LeptoNex à D’abord le 13 novembre à la 13ème réunion du [Réseau d'expertise scientifique et technique sur les espèces exotiques envahissantes](https://especes-exotiques-envahissantes.fr/reseau-dexpertise-scientifique-et-technique/) et à l'assemblée générale de la [zone atelier santé environnement Camargue](https://www.zacam.cnrs.fr/) du CNRS. 13-14 novembre 2025. Les diapos de la présentation sont [ici](https://doi.org/10.6084/m9.figshare.30939089).
+* Conférence immersive sur la loutre d'Europe et le fleuve Lez dans le cadre des [Échappées inattendues du CNRS](https://echappeesinattendues.cnrs.fr/). 2-3-4 octobre 2026. Les diapos et le texte sont disponibles [ici](https://sdrive.cnrs.fr/s/bpbpEyDRFRG8tzC) et [là](https://sdrive.cnrs.fr/s/5bqNmgkNCSHBgTq).
+
+* Talk at the annual conference of the French National Research Group in Statistical Ecology 'Bayesian Decision Theory for Wildlife Management under Uncertainty'. 26-27 May 2026. Slides available [here](https://doi.org/10.6084/m9.figshare.35083126).
+
+* Conférence ['Loutre sur le Lez : comprendre la biodiversité en ville'](https://www.billetweb.fr/loutre-sur-le-lez-comprendre-la-biodiversite-en-ville) à Planet Ocean (aquarium Montpellier). 10 mars 2026. Les diapos de la présentation sont [ici](https://doi.org/10.6084/m9.figshare.35448622).
+
+* Présentation du projet LeptoNex à la 13ème réunion du [Réseau d'expertise scientifique et technique sur les espèces exotiques envahissantes](https://especes-exotiques-envahissantes.fr/reseau-dexpertise-scientifique-et-technique/) et à l'assemblée générale de la [zone atelier santé environnement Camargue](https://www.zacam.cnrs.fr/) du CNRS. 13-14 novembre 2025. Les diapos de la présentation sont [ici](https://doi.org/10.6084/m9.figshare.30939089).
 
 * Conférence avec Stéphanie Grosset sur la biodiversité du Lez dans le cadre d'une journée Science et Société de l'OSU OREME. 13 novembre 2025. La vidéo de la présentation est disponible [ici](https://www.youtube.com/watch?v=woOTTC2E_hw) et les diapos [là](https://doi.org/10.6084/m9.figshare.30940874).
+
+* Talk at the annual seminar of the Center for Environmental Economics - Montpellier 'Structured decision making, wildlife management and dynamic programming'. 2-3 October 2025. Slides available [here](https://doi.org/10.6084/m9.figshare.35448547).
 
 * Conférence Pint of Science "Au fil de l’eau du Lez : à la découverte de la loutre d’Europe sur Montpellier". 20 mai 2025. La présentation est disponible [ici](https://doi.org/10.6084/m9.figshare.29603153.v1).
 
@@ -23,6 +31,8 @@ weight = 7
 * Séminaire pour l'Office Français de la Biodiversité "My paper was proved wrong". 30 janvier 2025. La présentation est disponible [ici](https://doi.org/10.6084/m9.figshare.29603099.v1). Le papier est [ici](https://www.nature.com/articles/d41586-024-02870-z) et le texte intégral [là](https://docs.google.com/document/d/1hPvaZ7w7o88zdwWKf3l3WDmhDd-FPIlrgGaz-DVSIa0/edit?usp=sharing).
 
 * Conférence grand public au Gazette Café organisée par l'association "Addict aux Sciences"" : [« Au fil de l’eau du Lez : à la découverte de la loutre d’Europe sur la métropole de Montpellier »](https://oreme.org/evenements/la-loutre-du-lez/). 21 janvier 2025. La présentation est disponible [ici](https://doi.org/10.6084/m9.figshare.26297149.v1).
+
+* Spatial occupancy models for data collected on stream networks. July 19, 2024. Talk at the 2024 International Statistical Ecology Conference in Swansea. You can download the slides [here](https://doi.org/10.6084/m9.figshare.26968879).
 
 * Conférence grand public dans le cadre des 8 jours de la biodiversité organisés par l'inter-assos ARBORESCENCE : « Au fil de l’eau du Lez : à la découverte de la loutre d’Europe sur la métropole de Montpellier ». 29 février 2024. La présentation est disponible [ici](https://doi.org/10.6084/m9.figshare.26297149.v1).
 
